@@ -1,0 +1,90 @@
+:root {
+    --primary: 75 94% 57%;
+    --white: 0 0% 100%;
+
+    --grey-700: 0 0% 20%;
+    --grey-800: 0 0% 12%;
+    --grey-900: 0 0% 8%;
+
+    --space-300: 1.5rem;
+    --space-200: 1rem;
+    --space-100: .5rem;
+}
+.primary {
+    color: hsl(var(--primary));
+}
+.text-preset-1,
+.text-preset-2,
+.text-preset-3 {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: .87rem;
+}
+.text-preset-1 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+.text-preset-2 {
+    font-weight: 600;
+}
+.text-preset-3 {
+    font-weight: 400;
+}
+body {
+    background-color: hsl(var(--grey-900));
+    color: hsl(var(--white));
+    height: 98vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-200);
+}
+.card {
+    background-color: hsl(var(--grey-800));
+    padding: 2rem;
+    gap: var(--space-300);
+    border-radius: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    width: min(21rem, 90vw);
+}
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-300);
+}
+.about img {
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+}
+.details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-100);
+}
+.details h1,
+.details h2 {
+    margin: 0;
+}
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-200);
+}
+.links a {
+    text-decoration: none;
+    text-align: center;
+    background-color: hsl(var(--grey-700));
+    padding: 1rem;
+    border-radius: .5rem;
+    color: hsl(var(--white));
+}
+.links a:hover {
+    background-color: hsl(var(--primary));
+    color: hsl(var(--grey-900));
+}
